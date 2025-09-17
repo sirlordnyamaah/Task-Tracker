@@ -1,0 +1,26 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color:rgb(243, 255, 20);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(18, 229, 190, 0.169);
+}
+
+form {
+    margin-bottom: 20px;
+}
+#main-image {
+    height: 300px;
+    width: auto;
+}
+.center {
+    text-align: center;
+}
